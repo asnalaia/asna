@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "980740621700",
+    "project_id": "asnacantik-1dfad",
+    "storage_bucket": "asnacantik-1dfad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980740621700:android:8af0cfc9f1d258cbb9c9d1",
+        "android_client_info": {
+          "package_name": "com.example.anime_verse"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "980740621700-hpshdo62iuo24a0ne3ug5afs56olidtt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.anime_verse",
+            "certificate_hash": "26e0153e1b2f071e049a11f934c6de7b40f12882"
+          }
+        },
+        {
+          "client_id": "980740621700-bd5kk8jsb9upk0ggj19g9m9tg2ogul2o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSi2Rpdghn8kVu71_YFPdFKh7rE7DaQwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "980740621700-bd5kk8jsb9upk0ggj19g9m9tg2ogul2o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
